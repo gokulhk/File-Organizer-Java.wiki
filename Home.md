@@ -2,10 +2,12 @@
 
 ## Below are index to this Project's Wiki Documentation.
 
-1.Dealing with File type.
-2.Dealing with File Category.
-3.Dealing with both  File type and File Category.
-4.Dealing with Sub Folders.
+<ol>
+<li> Dealing with File type. </li>
+<li> Dealing with File Category.</li>
+<li> Dealing with both  File type and File Category.</li>
+<li> Dealing with Sub Folders.</li>
+</ol>
 
 ##end
 
